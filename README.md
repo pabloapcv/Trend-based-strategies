@@ -55,8 +55,8 @@ This project focuses on **trend-based trading strategies** that:
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/pabloapcv/trend-based-strategies.git
-cd trend-based-strategies
+git clone https://github.com/pabloapcv/Trend-based-strategies.git
+cd Trend-based-strategies
 ```
 
 2. **Install dependencies:**
